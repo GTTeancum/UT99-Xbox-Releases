@@ -45,6 +45,8 @@ See [source and build documentation](SOURCE_README.md) and the [final release st
   <img src="screenshots/box-art.png" alt="Unreal Tournament Xbox box art" width="760">
 </p>
 
+[Download the Xbox artwork pack](https://github.com/GTTeancum/UT99-Xbox-Releases/releases/download/1.2/Unreal-Tournament-Xbox-Artwork.zip) for the printable sleeve, matching disc, and XBMC4Gamers dashboard art.
+
 <p>
   <img src="screenshots/halo-elite-plasma-rifle.png" alt="Halo Elite holding the plasma rifle on DM-Turbine in the Xbox v1.2 build" width="760">
 </p>
